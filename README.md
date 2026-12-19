@@ -7,7 +7,7 @@ imágenes los pones tú (por ejemplo en OBS).
 
 - **Deportes:** fútbol, fútbol sala, voleibol, baloncesto, atletismo, natación, danza artística, gimnasia,
   tenis, béisbol, rugby, ciclismo y genérico. Puedes crear los tuyos desde la interfaz.
-- **Fuentes de video:** cualquier enlace web (YouTube, VDO.Ninja, Twitch…) o captura de pantalla.
+- **Fuentes de video:** cualquier enlace web (YouTube, URL, Twitch…) o captura de pantalla.
 - **Voces:** Edge TTS (gratis), Gemini TTS y ElevenLabs, con respaldo automático a Edge TTS si algo falla.
 - **Contexto:** participantes, dorsales, historia del encuentro y patrocinadores que se mencionan en los silencios.
 - **Perfiles:** guarda y carga el contexto de cada evento en archivos JSON.
